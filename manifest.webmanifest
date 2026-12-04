@@ -1,14 +1,14 @@
 {
-  "name": "Rungwise",
-  "short_name": "Rungwise",
+  "name": "Llama Ladder",
+  "short_name": "Llama Ladder",
   "description": "Climb from one word to another, one letter at a time. Daily puzzle, unlimited play.",
   "id": "/rungwise/",
   "start_url": "/rungwise/",
   "scope": "/rungwise/",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#f5efe3",
-  "theme_color": "#1d2a4d",
+  "background_color": "#eef4f8",
+  "theme_color": "#1f3f73",
   "categories": [
     "games",
     "education"
