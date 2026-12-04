@@ -1,6 +1,6 @@
 {
-  "name": "Llama Ladder",
-  "short_name": "Llama Ladder",
+  "name": "Llamble",
+  "short_name": "Llamble",
   "description": "Climb from one word to another, one letter at a time. Daily puzzle, unlimited play.",
   "id": "/rungwise/",
   "start_url": "/rungwise/",
