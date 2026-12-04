@@ -1,0 +1,42 @@
+{
+  "name": "Rungwise",
+  "short_name": "Rungwise",
+  "description": "Climb from one word to another, one letter at a time. Daily puzzle, unlimited play.",
+  "id": "/rungwise/",
+  "start_url": "/rungwise/",
+  "scope": "/rungwise/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f5efe3",
+  "theme_color": "#1d2a4d",
+  "categories": [
+    "games",
+    "education"
+  ],
+  "icons": [
+    {
+      "src": "/rungwise/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/rungwise/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/rungwise/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/rungwise/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
